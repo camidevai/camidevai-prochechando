@@ -17,7 +17,7 @@ const starterCategories = [
 ]
 const normalize = (text) => text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
 const asset = (path) => `${import.meta.env.BASE_URL}${path}`
-const coverAsset = (guide) => asset(`apob/${guide.id}.${guide.coverExt || 'webp'}`)
+const coverAsset = (guide) => guide.coverUrl || asset(`apob/${guide.id}.${guide.coverExt || 'webp'}`)
 const folder = 'https://drive.google.com/drive/folders/1DeTZjeO4HDFXhQj6th7mqZxr79yPNCmB'
 const dateLabel = (date) => new Intl.DateTimeFormat('es-CL', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' }).format(new Date(date))
 
@@ -77,7 +77,7 @@ export default function ApobPage() {
       <section className="ap-featured" id="destacadas" aria-labelledby="ap-featured-title">
         <div className="ap-featured-head"><div><span className="ap-eyebrow">IDEAS PARA INSPIRARTE</span><h2 id="ap-featured-title">De una idea a tu propio video ✦</h2><p>Tres proyectos para inspirarte antes de explorar la biblioteca completa.</p></div><a href="#guias">Todas las guías ↓</a></div>
         <div className="ap-featured-grid">{featured.map((g,i) => <article className="ap-feature-card" key={g.id}>
-          <a href={g.url} target="_blank" rel="noopener noreferrer" className="ap-feature-image"><img src={coverAsset(g)} alt={`Portada de ${g.title}`} loading="lazy" /></a>
+          <a href={g.url} target="_blank" rel="noopener noreferrer" className="ap-feature-image"><img src={coverAsset(g)} alt={`Portada de ${g.title}`} loading="lazy" onError={e => { const img = e.currentTarget; if (!img.dataset.fallback) { img.dataset.fallback = "1"; img.src = `https://drive.google.com/thumbnail?id=${encodeURIComponent(g.id)}&sz=w600` } else { img.style.display = "none" } }} /></a>
           <div className="ap-feature-body"><span>{i === 2 ? 'PARA COMENZAR' : g.category}</span><h3>{g.title}</h3><p>{g.description}</p><a href={g.url} target="_blank" rel="noopener noreferrer">Aprender a hacerlo ↗</a></div>
         </article>)}</div>
         <div className="ap-three-steps"><h3>Tu primera creación en tres pasos</h3><ol>
