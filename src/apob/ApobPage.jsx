@@ -19,6 +19,38 @@ const normalize = (text) => text.normalize('NFD').replace(/[\u0300-\u036f]/g, ''
 const asset = (path) => `${import.meta.env.BASE_URL}${path}`
 const coverAsset = (guide) => guide.coverUrl || asset(`apob/${guide.id}.${guide.coverExt || 'webp'}`)
 const folder = 'https://drive.google.com/drive/folders/1DeTZjeO4HDFXhQj6th7mqZxr79yPNCmB'
+const additionalFiles = [
+  {
+    "id": "1PAeluBX-1AVqpnSr8gLxaAe3vv21FY27",
+    "title": "paso_a_paso_apob.md",
+    "url": "https://docs.google.com/document/d/1PAeluBX-1AVqpnSr8gLxaAe3vv21FY27/edit?usp=drivesdk&ouid=110140035596305333623&rtpof=true&sd=true",
+    "type": "Markdown"
+  },
+  {
+    "id": "1K6qjRnZCdSxhjE6KQx2AeV3iDe1lYgng",
+    "title": "CamiDevAI_zombis_subtitulos_sin_voz.mp4",
+    "url": "https://drive.google.com/file/d/1K6qjRnZCdSxhjE6KQx2AeV3iDe1lYgng/view?usp=drivesdk",
+    "type": "Video"
+  },
+  {
+    "id": "1IBZPR6_W423PxJ0XH0JUd4VxFuVp8K2xbYwVF40IIG8",
+    "title": "CODIGO DESCUENTO 15 %",
+    "url": "https://docs.google.com/document/d/1IBZPR6_W423PxJ0XH0JUd4VxFuVp8K2xbYwVF40IIG8/edit?usp=drivesdk",
+    "type": "Documento"
+  },
+  {
+    "id": "18zkKhmmeTyBQofAvxKlsS7mPDYIDYEJY",
+    "title": "TALLER MAQUILLAJE TEMUCO.jpeg",
+    "url": "https://drive.google.com/file/d/18zkKhmmeTyBQofAvxKlsS7mPDYIDYEJY/view?usp=drivesdk",
+    "type": "Imagen"
+  },
+  {
+    "id": "1PXWFOyOOJ1CxmOXf2nc5fud_bYMnd6Jbkc_k4M6Lpt8",
+    "title": "PROMPT PARA CREAR MUÑECA",
+    "url": "https://docs.google.com/document/d/1PXWFOyOOJ1CxmOXf2nc5fud_bYMnd6Jbkc_k4M6Lpt8/edit?usp=drivesdk",
+    "type": "Documento"
+  }
+]
 const dateLabel = (date) => new Intl.DateTimeFormat('es-CL', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' }).format(new Date(date))
 
 function GuideCard({ guide, index }) {
@@ -91,6 +123,10 @@ export default function ApobPage() {
         <div className="ap-filters" role="group" aria-label="Filtrar por temática">{categories.map(c => <button key={c} aria-pressed={category === c} className={category === c ? 'is-active' : ''} onClick={() => update('categoria', c)}>{c}<span>{c === 'Todas' ? guides.length : guides.filter(g => g.category === c).length}</span></button>)}</div>
         <div className="ap-results"><p role="status" aria-live="polite">{visible.length} {visible.length === 1 ? 'guía para explorar' : 'guías para explorar'}</p>{(query || category !== 'Todas' || sort !== 'recientes') && <button onClick={() => setParams({}, { replace: true })}>Limpiar filtros ×</button>}</div>
         {visible.length ? <div className="ap-grid">{visible.map((g, i) => <GuideCard key={g.id} guide={g} index={i} />)}</div> : <div className="ap-empty"><span>✦</span><h3>Probemos con otra idea</h3><p>No encontramos guías con estos filtros. Prueba otra palabra o explora todas las categorías.</p><button className="ap-button" onClick={() => setParams({}, { replace: true })}>Ver todas las guías</button></div>}
+      </section>
+      <section className="ap-library" id="otros-archivos" aria-labelledby="ap-other-title">
+        <div className="ap-section-head"><div><span className="ap-eyebrow">CARPETA DE DRIVE</span><h2 id="ap-other-title">Otros archivos<span>✦</span></h2><p>Materiales adicionales en la carpeta original, separados de las guías PDF. Su acceso depende de los permisos de Google Drive.</p></div><a className="ap-drive-link" href={folder} target="_blank" rel="noopener noreferrer">Abrir carpeta completa ↗</a></div>
+        <div className="ap-grid">{additionalFiles.map(f => <article className="ap-guide" key={f.id}><div className="ap-guide-content"><span className="ap-category">{f.type}</span><h3><a href={f.url} target="_blank" rel="noopener noreferrer">{f.title}</a></h3><div className="ap-card-bottom"><a href={f.url} target="_blank" rel="noopener noreferrer">Abrir archivo ↗</a></div></div></article>)}</div>
       </section>
       <ContactForm variant="apob" />
       <section className="ap-bottom-cta"><span>¿YA TIENES UNA IDEA?</span><h2>Ahora te toca crear a ti.</h2><p>Abre la guía que más te guste y dale tu propio giro.</p><a className="ap-button" href="https://mega.apob.ai/Camidevai" target="_blank" rel="noopener noreferrer">Abrir APOB con CamiDevAI ↗</a></section>
