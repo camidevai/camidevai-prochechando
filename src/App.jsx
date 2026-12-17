@@ -1,3 +1,4 @@
+import { Navigation } from './Editorial'
 import { useEffect, useState } from 'react'
 import './App.css'
 import './sections.css'
@@ -74,9 +75,9 @@ footer{font-size:9px;letter-spacing:.5px}
 
     }
     `}</style>
-    <div className="cami-home"><div className="cami-cover">
+    <div className="cami-home"><Navigation/><div className="cami-cover">
     
-<header><div className="brand"><i className="star"></i>CamiDevAI</div><nav><a href="https://camidevai.github.io/camidevai-prochechando/herramientas">Herramientas</a><a className="cta" href="https://calendar.app.google/ZV6dGDV6JYxfs5sZ7">Agendar ↗</a></nav></header>
+
 <main><section><small>Camila Bañares · Ingeniera TI</small><h1>Inteligencia<br/>artificial,<br/><em>en simple.</em></h1><p>Te enseño a usar la IA con ejemplos de tu trabajo, desde crear un video hasta automatizar una tarea.</p>
 <details name="servicios"><summary><small>01</small>Charlas</summary><p>Llevo a tu evento una demostración en vivo de cómo usar IA en el día a día.<a href="https://calendar.app.google/ZV6dGDV6JYxfs5sZ7">Invítame a tu evento ↗</a></p></details>
 <details name="servicios"><summary><small>02</small>Talleres para equipos</summary><p>Elegimos una tarea de tu equipo y practicamos cómo resolverla con IA paso a paso.<a href="https://calendar.app.google/ZV6dGDV6JYxfs5sZ7">Conversemos sobre tu equipo ↗</a></p></details>
