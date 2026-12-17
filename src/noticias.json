@@ -5,7 +5,10 @@
     "price": "Gratis",
     "title": "De una conversación a una tarea",
     "summary": "Google amplía las acciones por voz en Gemini Live a nivel mundial. El agente que mantiene un hilo continuo parte en Australia, Estados Unidos, Canadá y Corea del Sur. Chile aún no figura en esa lista.",
-    "url": "https://blog.google/intl/en-au/products/explore-get-answers/the-new-gemini-agent-australia/"
+    "url": "https://blog.google/intl/en-au/products/explore-get-answers/the-new-gemini-agent-australia/",
+    "cover": "2026-12-17",
+    "panel": 0,
+    "alt": "Micrófono con ondas de voz y una tarea completada"
   },
   {
     "date": "2026-12-08",
@@ -13,7 +16,10 @@
     "price": "Con plan gratis",
     "title": "Crea imágenes para tus diapositivas",
     "summary": "Puedes probar el modelo en Gemini. Para usarlo dentro de Presentaciones de Google necesitas un plan compatible. Prueba a generar tres portadas para una misma charla y compara cuál se entiende mejor en pequeño.",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+    "cover": "2026-12-17",
+    "panel": 1,
+    "alt": "Un lápiz y una banana que sale de un cuadro"
   },
   {
     "date": "2026-11-10",
@@ -21,6 +27,9 @@
     "price": "De pago",
     "title": "Convierte las cifras de tu CRM en una historia",
     "summary": "Claude Data permite explicar un cambio en tus ventas con gráficos y texto. Necesitas un plan de pago y conectar una fuente de datos. La opción de compartir en vivo se lanzó en beta.",
-    "url": "https://claude.com/changelog/claude-data-generally-available"
+    "url": "https://claude.com/changelog/claude-data-generally-available",
+    "cover": "2026-12-17",
+    "panel": 2,
+    "alt": "Gráfico de ventas que emerge de un computador"
   }
 ]
