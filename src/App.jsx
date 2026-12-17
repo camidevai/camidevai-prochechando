@@ -30,6 +30,8 @@ export default function App() {
     #cchia .guides a:hover{text-decoration:underline;text-underline-offset:4px}
     #cchia .guides a:after{content:'↗';color:#6534da}
     @media(max-width:780px){#cchia{grid-template-columns:100%;gap:32px}}
+    .cami-cover a.cv-download{display:inline-flex;align-items:center;gap:10px;border:1px solid #6534da;border-radius:40px;color:#5524b6;font:bold 15px Arial;padding:12px 19px;margin:0 0 24px}
+    .cami-cover a.cv-download:hover,.cami-cover a.cv-download:focus-visible{background:#6534da;color:white}
     .cami-home {background:#faf8f2;min-height:100svh}
     .cami-cover {
     
@@ -94,6 +96,7 @@ footer{font-size:9px;letter-spacing:.5px}
     
 
 <main><section><small>Camila Bañares · Ingeniera TI</small><h1>Inteligencia<br/>artificial,<br/><em>en simple.</em></h1><p>Te enseño a usar la IA con ejemplos de tu trabajo, desde crear un video hasta automatizar una tarea. Soy <a href="#cchia" style={{color:'#6031bd',fontWeight:600}}>vicepresidenta de la CCHIA ↓</a></p>
+<a className="cv-download" href={import.meta.env.BASE_URL+'CV-Camila-Banares-ATS.pdf'} download="CV-Camila-Banares-ATS.pdf"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>Descargar mi CV (PDF)</a>
 <details name="servicios"><summary><small>01</small>Charlas</summary><p>Llevo a tu evento una demostración en vivo de cómo usar IA en el día a día.<a href="https://calendar.app.google/ZV6dGDV6JYxfs5sZ7">Invítame a tu evento ↗</a></p></details>
 <details name="servicios"><summary><small>02</small>Talleres para equipos</summary><p>Elegimos una tarea de tu equipo y practicamos cómo resolverla con IA paso a paso.<a href="https://calendar.app.google/ZV6dGDV6JYxfs5sZ7">Conversemos sobre tu equipo ↗</a></p></details>
 <details name="servicios"><summary><small>03</small>Videos para marcas</summary><p>Pruebo tu producto y muestro en un reel cómo lo usaría en una situación real.<a href="https://calendar.app.google/ZV6dGDV6JYxfs5sZ7">Propón una colaboración ↗</a></p></details>
