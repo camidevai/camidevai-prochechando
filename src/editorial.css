@@ -3,7 +3,7 @@ body,#root .cd-page,#root .apob-page{background:#faf8f2;color:#211a2b;font:17px 
 #root .cd-nav,.cd-end{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 0;border-bottom:1px solid #ccc6cf}
 .cd-nav a,.cd-end a,.cd-feed a{color:inherit;text-decoration:none}
 .cd-logo{display:flex;gap:9px;align-items:center;font:bold 25px Arial;letter-spacing:-1.4px}
-.cd-logo i{width:31px;aspect-ratio:1;background:#6534da;clip-path:polygon(40% 0,60% 0,60% 32%,86% 13%,99% 31%,69% 50%,99% 69%,86% 87%,60% 68%,60% 100%,40% 100%,40% 68%,14% 87%,1% 69%,31% 50%,1% 31%,14% 13%,40% 32%)}
+.cd-logo i{display:block;width:40px;aspect-ratio:1;flex:none;background:center/contain no-repeat url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20128%20128%22%20width%3D%22128%22%20height%3D%22128%22%3E%0A%3Ctitle%3ECamiDevAI%3C%2Ftitle%3E%0A%3Cpath%20fill%3D%22%2380002f%22%20d%3D%22M8%2093C-5%2060%2023%2010%2066%206C92%203%20116%2023%20109%2036C102%2023%2072%2028%2057%2048C43%2067%2045%2088%2064%20100C81%20111%20104%20108%20119%2093C104%20124%2043%20135%2017%20106C4%2092%2012%2083%2023%2073C37%2061%2032%2035%2071%2019C23%2029%2030%2063%208%2093Z%22%2F%3E%0A%3Cpath%20d%3D%22M77%2045L107%2066L77%2087%22%20stroke%3D%22%237700f5%22%20fill%3D%22none%22%20stroke-width%3D%2213%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%0A%3C%2Fsvg%3E")}
 .cd-nav nav{display:flex;gap:28px;margin-left:auto;font:15px Arial}
 .cd-nav nav a.active,.cd-nav nav a:hover,.cd-feed a,.cd-end a:hover{color:#6534da;text-decoration:underline;text-underline-offset:5px}
 .cd-nav .cd-action{background:#6534da;color:white;padding:13px 20px;border-radius:50px;font:bold 15px Arial}
@@ -39,7 +39,7 @@ body,#root .cd-page,#root .apob-page{background:#faf8f2;color:#211a2b;font:17px 
 #root .cf-title{font-size:clamp(34px,4vw,58px)}
 #root .cf-aside{align-self:start}
 @media(max-width:700px){
-#root .cd-nav{flex-wrap:wrap;padding:16px 0}.cd-logo{font-size:21px}.cd-logo i{width:24px}
+#root .cd-nav{flex-wrap:wrap;padding:16px 0}.cd-logo{font-size:21px}.cd-logo i{width:33px}
 .cd-nav nav{order:3;width:100%;justify-content:space-between;gap:4px;font-size:14px}.cd-nav .cd-action{font-size:13px;padding:11px 15px}
 .cd-intro{padding:32px 0 16px}.cd-feed article{grid-template-columns:1fr;gap:16px;padding:24px 0}
 .cd-feed article>div:first-child{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:14px}.cd-feed strong{margin:0}
