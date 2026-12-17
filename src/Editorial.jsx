@@ -10,12 +10,13 @@ import './editorial.css'
 export function Navigation() {
   const {pathname} = useLocation()
   const apob = pathname.startsWith('/apob')
-  return <><header className="cd-nav">
+  return <><style>{'@media(max-width:830px){#root .cd-nav{flex-wrap:wrap;gap:14px}#root .cd-nav nav{order:3;width:100%;justify-content:space-between;gap:4px;font-size:clamp(11px,3.45vw,15px)}}'}</style><header className="cd-nav">
     <NavLink to="/" className="cd-logo"><i aria-hidden="true"/>CamiDevAI</NavLink>
     <nav aria-label="Principal">
       <NavLink to="/herramientas">Herramientas</NavLink>
       <NavLink to="/apob">Guías APOB</NavLink>
       <NavLink to="/noticias">Noticias</NavLink>
+      <a href={import.meta.env.BASE_URL+'#cchia'}>CCHIA</a>
     </nav>
     <a className="cd-action" href={apob?'https://mega.apob.ai/Camidevai':'https://calendar.app.google/ZV6dGDV6JYxfs5sZ7'}>{apob?'Crear en APOB':'Agendar'} ↗</a>
   </header>
