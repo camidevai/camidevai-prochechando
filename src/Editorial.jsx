@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { Fragment, useEffect, useState } from 'react'
 import { NavLink, useLocation } from 'react-router-dom'
 import { useTools } from './herramientas/useTools'
 import { useSeo } from './herramientas/useSeo'
@@ -10,7 +10,7 @@ import './editorial.css'
 export function Navigation() {
   const {pathname} = useLocation()
   const apob = pathname.startsWith('/apob')
-  return <header className="cd-nav">
+  return <><header className="cd-nav">
     <NavLink to="/" className="cd-logo"><i aria-hidden="true"/>CamiDevAI</NavLink>
     <nav aria-label="Principal">
       <NavLink to="/herramientas">Herramientas</NavLink>
@@ -19,11 +19,35 @@ export function Navigation() {
     </nav>
     <a className="cd-action" href={apob?'https://mega.apob.ai/Camidevai':'https://calendar.app.google/ZV6dGDV6JYxfs5sZ7'}>{apob?'Crear en APOB':'Agendar'} ↗</a>
   </header>
+    <a className="cd-contact" href={import.meta.env.BASE_URL+'#formulario'} aria-label="Escríbeme · Cuéntanos tu proyecto">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round" aria-hidden="true"><path d="M5 18a9 9 0 1 1 4 2L3 22z"/><path d="M8 10h8M8 14h5"/></svg>Escríbeme
+    </a></>
 }
 
 function Directory(){
   const data = useTools()
   return <Catalogo {...data}/>
+}
+
+const covers=import.meta.glob('./covers/*.json',{import:'default'})
+function Cover({item}){
+  const [src,setSrc]=useState('')
+  useEffect(()=>{
+    let active=true
+    const get=covers['./covers/'+item.cover+'.json']
+    if(get) get().then(data=>{if(active)setSrc(data)}).catch(()=>{})
+    return ()=>{active=false}
+  },[item.cover])
+  const position=item.panel==null?50:item.panel*50
+  return <div className="cd-art">{src && <img loading="lazy" src={src} alt={item.alt||item.tool} style={{objectPosition:'50% '+position+'%'}}/>}</div>
+}
+
+function Promo({guides}){
+  return <aside className="cd-promo" aria-label="Promoción de CamiDevAI">
+    <div><span>Promoción de CamiDevAI</span>
+    <b>{guides?'¿Quieres recrear los efectos de mis videos?':'¿Quieres llevar la IA a tu equipo?'}</b></div>
+    {guides?<NavLink to="/apob">Ver guías APOB ↗</NavLink>:<a href={import.meta.env.BASE_URL+'#formulario'}>Consultar por talleres ↗</a>}
+  </aside>
 }
 
 function Feed(){
@@ -34,10 +58,11 @@ function Feed(){
       {['Todas','Gratis','Con plan gratis','De pago'].map(p=><button key={p} aria-pressed={filter===p} onClick={()=>setFilter(p)}>{p}</button>)}
     </div>
     {!items.length && <p>Aún no hay noticias con este precio.</p>}
-    {items.map(n=><article key={n.url}>
-      <div><time dateTime={n.date}>{new Date(n.date+'T12:00:00').toLocaleDateString('es-CL',{day:'numeric',month:'short',year:'numeric'})}</time><strong>{n.tool}</strong><small>{n.price}</small></div>
-      <div><h2>{n.title}</h2><p>{n.summary}</p><a href={n.url} target="_blank" rel="noopener noreferrer">Ver anuncio oficial ↗</a></div>
-    </article>)}
+    {items.map((n,i)=><Fragment key={n.url}><article>
+      <Cover item={n}/>
+      <div><div className="cd-meta"><time dateTime={n.date}>{new Date(n.date+'T12:00:00').toLocaleDateString('es-CL',{day:'numeric',month:'short',year:'numeric'})}</time><strong>{n.tool}</strong><small>{n.price}</small></div>
+      <h2>{n.title}</h2><p>{n.summary}</p><a href={n.url} target="_blank" rel="noopener noreferrer">Ver anuncio oficial ↗</a></div>
+    </article>{i<items.length-1 && i%5===1 && <Promo guides={i%10===1}/>}</Fragment>)}
   </main>
 }
 
