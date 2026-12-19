@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-18",
+    "tool": "Gemini Helium",
+    "price": "Con plan gratis",
+    "title": "Gemini Helium llega para procesar tareas en lote",
+    "summary": "Prueba a agrupar cientos de comentarios de un reel por tema y convertir las preguntas más frecuentes en ideas para tu próximo video. En la app gratuita, Gemini decide cuándo usar Helium. En Chile, la API admite hasta un millón de tokens de contexto y cobra US$1,50 por millón de tokens de entrada y US$7,50 por millón de salida.",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "cover": "2026-12-18-gemini-helium",
+    "alt": "Un globo amarillo levanta una máquina violeta que clasifica mensajes en tres pilas de colores."
+  },
+  {
     "date": "2026-12-15",
     "tool": "Gemini Live",
     "price": "Gratis",
