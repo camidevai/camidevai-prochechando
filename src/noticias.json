@@ -1,6 +1,16 @@
 [
   {
     "date": "2026-12-18",
+    "tool": "ChatGPT Skydive",
+    "price": "De pago",
+    "title": "Skydive ofrece hasta una hora semanal sin costo extra",
+    "summary": "Prueba a pedirle a Skydive que te guíe para ordenar las fotos de un viaje por destino en tu computador. En Chile, la promoción llega gradualmente a usuarios de ChatGPT Plus y de Business con licencia Standard. Incluye hasta una hora a velocidad predeterminada cada siete días desde el primer uso y termina el 2 de enero de 2027 a las 15:00 de Santiago.",
+    "url": "https://help.openai.com/en/articles/20001753-skydive-holiday-promo",
+    "cover": "2026-12-18-skydive-promo",
+    "alt": "Un brazo robótico ordena fotos en una carpeta de un computador violeta junto a un cronómetro amarillo."
+  },
+  {
+    "date": "2026-12-18",
     "tool": "Gemini Helium",
     "price": "Con plan gratis",
     "title": "Gemini Helium llega para procesar tareas en lote",
