@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-21",
+    "tool": "Claude 3D Builds",
+    "price": "De pago",
+    "title": "Claude convierte bocetos en modelos para imprimir en 3D",
+    "summary": "Dibuja un pingüino que sostenga tu celular, sube una foto del boceto y pídele a Claude que ajuste las patas al grosor de tu funda. Puedes exportar el modelo en STL o 3MF para imprimirlo. En Chile, la beta requiere Pro, Max o Ultra y activar la creación de archivos y la ejecución de código en la nube.",
+    "url": "https://claude.com/es/changelog/design-3d-parts-in-claude",
+    "cover": "2026-12-21-claude-3d-builds",
+    "alt": "Una impresora 3D violeta termina un pingüino amarillo junto al boceto a lápiz del mismo diseño."
+  },
+  {
     "date": "2026-12-18",
     "tool": "ChatGPT Skydive",
     "price": "De pago",
