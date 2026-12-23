@@ -11,6 +11,16 @@
   },
   {
     "date": "2026-12-18",
+    "tool": "Claude",
+    "price": "Con plan gratis",
+    "title": "Claude ya puede enviar archivos a tus apps conectadas",
+    "summary": "¿Preparaste una guía de rutas por La Araucanía? Pídele a Claude que guarde el PDF en tu nube desde el chat y autoriza el primer envío a esa app. El conector debe admitir archivos y, en el plan gratis, puedes adjuntar hasta 10 archivos por envío, con un máximo de 30 MB por archivo.",
+    "url": "https://claude.com/changelog/files-now-work-with-connectors",
+    "cover": "2026-12-18-claude-archivos",
+    "alt": "Una flecha violeta lleva la foto de un volcán y un lago desde una carpeta amarilla hasta una nube lila."
+  },
+  {
+    "date": "2026-12-18",
     "tool": "ChatGPT Skydive",
     "price": "De pago",
     "title": "Skydive ofrece hasta una hora semanal sin costo extra",
