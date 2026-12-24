@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-22",
+    "tool": "ChatGPT",
+    "price": "De pago",
+    "title": "Tu dot de ChatGPT transcribe reuniones y organiza los pendientes",
+    "summary": "Con permiso de todos, tu dot puede transcribir una reunión con una marca y dejarte una lista de tareas, como enviar el guion del reel el viernes. La función llega gradualmente a cuentas Business y Enterprise habilitadas en la app para macOS. Business Estándar cuesta US$25 por persona al mes con pago mensual y el precio puede variar en Chile.",
+    "url": "https://help.openai.com/en/articles/11391654-chatgpt-business-release-notes",
+    "cover": "2026-12-22-chatgpt-dot-reuniones",
+    "alt": "Tres ondas amarillas conectan un micrófono violeta con una libreta de tareas sobre fondo verde menta."
+  },
+  {
     "date": "2026-12-21",
     "tool": "Claude 3D Builds",
     "price": "De pago",
