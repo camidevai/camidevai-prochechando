@@ -1,6 +1,16 @@
 [
   {
     "date": "2026-12-22",
+    "tool": "Claude",
+    "price": "De pago",
+    "title": "Tus proyectos de Claude ya pueden intercambiar mensajes",
+    "summary": "Pídele a tu proyecto de guiones que consulte al de calendario editorial cuándo sale el próximo reel y adapte el cierre a esa fecha. La primera vez, tú decides si autorizas el intercambio una sola vez o de forma permanente. La beta requiere Pro, Max o Ultra y puedes desactivarla en cada proyecto.",
+    "url": "https://claude.com/changelog/projects-can-message-each-other",
+    "cover": "2026-12-22-claude-mensajes-proyectos",
+    "alt": "Una carpeta violeta con una claqueta y otra amarilla con un calendario conversan bajo dos globos de diálogo."
+  },
+  {
+    "date": "2026-12-22",
     "tool": "ChatGPT",
     "price": "De pago",
     "title": "Tu dot de ChatGPT transcribe reuniones y organiza los pendientes",
