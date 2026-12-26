@@ -21,6 +21,16 @@
   },
   {
     "date": "2026-12-21",
+    "tool": "Google Gemini",
+    "price": "Gratis",
+    "title": "Google reúne 70 consejos y prompts de IA en una guía gratuita",
+    "summary": "Prueba el consejo 54 en Gemini y pídele que compare dos días en Pucón en carpa y en cabaña, con un tope de $100.000 chilenos por persona. La guía está en inglés, pero puedes hacer la consulta en español desde Chile con el plan gratuito de Gemini, sujeto a límites de uso. Confirma los precios antes de reservar.",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+    "cover": "2026-12-21-google-70-consejos",
+    "alt": "De un libro violeta abierto emergen un volcán nevado, un lago y una carpa amarilla junto a tres monedas."
+  },
+  {
+    "date": "2026-12-21",
     "tool": "Claude 3D Builds",
     "price": "De pago",
     "title": "Claude convierte bocetos en modelos para imprimir en 3D",
