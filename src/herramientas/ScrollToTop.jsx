@@ -1,11 +1,13 @@
 import { useEffect } from 'react'
 import { useLocation } from 'react-router-dom'
 
-/** Lleva el scroll al inicio al cambiar de ruta (mejor UX entre páginas). */
+/** Respeta los enlaces a secciones y vuelve al inicio cuando cambia la ruta. */
 export default function ScrollToTop() {
-  const { pathname } = useLocation()
+  const { pathname, hash } = useLocation()
   useEffect(() => {
-    window.scrollTo({ top: 0, behavior: 'instant' in window ? 'instant' : 'auto' })
-  }, [pathname])
+    const target = hash ? document.getElementById(hash.slice(1)) : null
+    if (target) target.scrollIntoView({ behavior: 'auto' })
+    else window.scrollTo({ top: 0, behavior: 'auto' })
+  }, [pathname, hash])
   return null
 }

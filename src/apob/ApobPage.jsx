@@ -4,6 +4,7 @@ import { useSeo } from '../herramientas/useSeo'
 import ContactForm from '../ContactForm'
 import '../sections.css'
 import guides from './guides.json'
+import driveResources from '../drive-resources.json'
 import './apob.css'
 import './apob-overhaul.css'
 
@@ -19,38 +20,7 @@ const normalize = (text) => text.normalize('NFD').replace(/[\u0300-\u036f]/g, ''
 const asset = (path) => `${import.meta.env.BASE_URL}${path}`
 const coverAsset = (guide) => guide.coverUrl || asset(`apob/${guide.id}.${guide.coverExt || 'webp'}`)
 const folder = 'https://drive.google.com/drive/folders/1DeTZjeO4HDFXhQj6th7mqZxr79yPNCmB'
-const additionalFiles = [
-  {
-    "id": "1PAeluBX-1AVqpnSr8gLxaAe3vv21FY27",
-    "title": "paso_a_paso_apob.md",
-    "url": "https://docs.google.com/document/d/1PAeluBX-1AVqpnSr8gLxaAe3vv21FY27/edit?usp=drivesdk&ouid=110140035596305333623&rtpof=true&sd=true",
-    "type": "Markdown"
-  },
-  {
-    "id": "1K6qjRnZCdSxhjE6KQx2AeV3iDe1lYgng",
-    "title": "CamiDevAI_zombis_subtitulos_sin_voz.mp4",
-    "url": "https://drive.google.com/file/d/1K6qjRnZCdSxhjE6KQx2AeV3iDe1lYgng/view?usp=drivesdk",
-    "type": "Video"
-  },
-  {
-    "id": "1IBZPR6_W423PxJ0XH0JUd4VxFuVp8K2xbYwVF40IIG8",
-    "title": "CODIGO DESCUENTO 15 %",
-    "url": "https://docs.google.com/document/d/1IBZPR6_W423PxJ0XH0JUd4VxFuVp8K2xbYwVF40IIG8/edit?usp=drivesdk",
-    "type": "Documento"
-  },
-  {
-    "id": "18zkKhmmeTyBQofAvxKlsS7mPDYIDYEJY",
-    "title": "TALLER MAQUILLAJE TEMUCO.jpeg",
-    "url": "https://drive.google.com/file/d/18zkKhmmeTyBQofAvxKlsS7mPDYIDYEJY/view?usp=drivesdk",
-    "type": "Imagen"
-  },
-  {
-    "id": "1PXWFOyOOJ1CxmOXf2nc5fud_bYMnd6Jbkc_k4M6Lpt8",
-    "title": "PROMPT PARA CREAR MUÑECA",
-    "url": "https://docs.google.com/document/d/1PXWFOyOOJ1CxmOXf2nc5fud_bYMnd6Jbkc_k4M6Lpt8/edit?usp=drivesdk",
-    "type": "Documento"
-  }
-]
+const additionalFiles = driveResources.apob
 const dateLabel = (date) => new Intl.DateTimeFormat('es-CL', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' }).format(new Date(date))
 
 function GuideCard({ guide, index }) {

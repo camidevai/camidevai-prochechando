@@ -4,6 +4,7 @@ import { useTools } from './herramientas/useTools'
 import { useSeo } from './herramientas/useSeo'
 import Catalogo from './herramientas/sections/Catalogo'
 import news from './noticias.json'
+import driveResources from './drive-resources.json'
 import ApobPage from './apob/ApobPage'
 import './editorial.css'
 
@@ -27,7 +28,7 @@ export function Navigation() {
 
 function Directory(){
   const data = useTools()
-  return <Catalogo {...data}/>
+  return <><section className="cd-drive-syntx" id="recursos-syntx" aria-labelledby="syntx-heading"><header><div><h2 id="syntx-heading">Guías y recursos de SYNTX</h2><p>Todos los archivos públicos de la carpeta original ({driveResources.syntx.length}).</p></div><a href="https://drive.google.com/drive/folders/18NX_XZzsoNDmBxW42a7WWboz_LEZrABi" target="_blank" rel="noopener noreferrer">Abrir carpeta Drive ↗</a></header><div className="cd-drive-syntx-grid">{driveResources.syntx.map(resource => <a key={resource.id} href={resource.url} target="_blank" rel="noopener noreferrer"><small>{resource.type}</small><strong>{resource.title}</strong><span aria-hidden="true">↗</span></a>)}</div></section><Catalogo {...data}/></>
 }
 
 const covers=import.meta.glob('./covers/*.json',{import:'default'})

@@ -15,6 +15,6 @@ La ruta `/apob` contiene el catálogo de guías PDF de CamiDevAI.
 3. Guardar su portada como `public/apob/<id>.webp`.
 4. Compilar y publicar en la rama `prochechando.ai`. Los totales y filtros se calculan desde los datos.
 
-La lista es editorial y no se sincroniza automáticamente con Drive. No se incluyó el flyer de maquillaje ni los documentos auxiliares que no son guías PDF. No se publican cupones ni promesas de descuento sin verificación actual.
+La lista editorial de PDF se complementa con `src/drive-resources.json`, que contiene los archivos públicos de APOB, SYNTX y CCHIA. Solo se agregan archivos cuyo acceso público se ha verificado; los materiales que no son PDF aparecen separados. Los documentos de descuento no garantizan una promoción vigente. El catálogo se actualiza manualmente; consultar la carpeta original para ver las incorporaciones posteriores.
 
 La guía «Convierte las piedras en tu castillo» se aloja en `public/apob/Guia_APOB_Castillo_CamiDevAI.pdf`, con su portada local y enlace público directo.
