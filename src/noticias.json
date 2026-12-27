@@ -21,6 +21,16 @@
   },
   {
     "date": "2026-12-21",
+    "tool": "Claude Sonnet 5.6",
+    "price": "Con plan gratis",
+    "title": "Claude Sonnet 5.6 llega al plan gratuito",
+    "summary": "Prueba el nuevo modelo desde Chile con un reto de programación. Pídele que cree en un solo archivo HTML un patito virtual que aletee cuando le das comida y se duerma cuando baja su energía. El plan gratuito de las aplicaciones de Claude tiene límites de uso por períodos de cinco horas y por semana.",
+    "url": "https://claude.com/es/changelog/claude-opus-5-6-and-sonnet-5-6",
+    "cover": "2026-12-21-claude-sonnet-56",
+    "alt": "Un patito amarillo asoma de la pantalla de un notebook violeta junto a un plato de comida y un control de videojuegos."
+  },
+  {
+    "date": "2026-12-21",
     "tool": "Google Gemini",
     "price": "Gratis",
     "title": "Google reúne 70 consejos y prompts de IA en una guía gratuita",
