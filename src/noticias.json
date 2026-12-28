@@ -21,6 +21,16 @@
   },
   {
     "date": "2026-12-21",
+    "tool": "Claude Duet",
+    "price": "De pago",
+    "title": "Claude Duet permite elegir el modelo y el nivel de esfuerzo",
+    "summary": "En Ajustes, elige un modelo y prueba un nivel de esfuerzo bajo para proponer títulos de un reel y uno alto para detectar contradicciones en el guion. En Chile, la función está incluida en Pro, Max y Ultra, y en Team si tu organización la habilita. Los modelos disponibles dependen de tu plan y Duet comparte sus límites de uso.",
+    "url": "https://claude.com/changelog/choose-claude-duet-model-on-more-plans",
+    "cover": "2026-12-21-duet-modelo-esfuerzo",
+    "alt": "Un globo de diálogo violeta con dos controles amarillos a distinta altura y una ampolleta encendida sobre fondo verde menta."
+  },
+  {
+    "date": "2026-12-21",
     "tool": "Claude Sonnet 5.6",
     "price": "Con plan gratis",
     "title": "Claude Sonnet 5.6 llega al plan gratuito",
