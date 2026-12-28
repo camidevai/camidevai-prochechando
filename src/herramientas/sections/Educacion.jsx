@@ -1,17 +1,20 @@
 import { Link } from 'react-router-dom'
-import DriveFolder from '../DriveFolder'
+import driveResources from '../../drive-resources.json'
+import guides from '../../apob/guides.json'
 
-// Carpetas de Drive con el material de cada tutorial (contenido en vivo).
+// Carpetas públicas y catálogos de tutoriales.
 const DRIVE_TUTORIALS = [
   {
     tool: 'APOB',
-    folderId: '1DeTZjeO4HDFXhQj6th7mqZxr79yPNCmB',
+    route: '/apob',
+    count: guides.length + driveResources.apob.length,
     url: 'https://drive.google.com/drive/folders/1DeTZjeO4HDFXhQj6th7mqZxr79yPNCmB?usp=sharing',
     note: 'Material paso a paso para crear videos con avatares en APOB.',
   },
   {
     tool: 'SYNTX',
-    folderId: '18NX_XZzsoNDmBxW42a7WWboz_LEZrABi',
+    anchor: 'recursos-syntx',
+    files: driveResources.syntx,
     url: 'https://drive.google.com/drive/folders/18NX_XZzsoNDmBxW42a7WWboz_LEZrABi?usp=sharing',
     note: 'Guía para aprovechar los más de 90 modelos de IA de SYNTX.',
   },
@@ -31,7 +34,7 @@ const RESOURCES = [
     type: 'Descargables',
     icon: 'folder',
     title: 'Tutoriales de APOB y SYNTX',
-    text: 'Descarga el material completo donde te enseño a usar APOB y SYNTX. Contenido siempre actualizado desde Google Drive.',
+    text: 'Descarga el material completo donde te enseño a usar APOB y SYNTX. Consulta las guías y materiales de cada carpeta pública.',
     cta: 'Ver material',
     href: '#tp-tutoriales',
     external: false,
@@ -116,14 +119,39 @@ export default function Educacion() {
           <div className="tp-tutoriales__head">
             <h3 className="tp-tutoriales__title">Material de tutoriales</h3>
             <p className="tp-tutoriales__sub">
-              Vista de las carpetas públicas de Drive. Para explorar guías APOB por proyecto,
-              utiliza nuestra biblioteca organizada de arriba.
+              Explora los archivos de las carpetas públicas de Drive. Las guías APOB
+              tienen su propia biblioteca organizada por temática.
             </p>
           </div>
 
           <div className="tp-tutoriales__grid">
             {DRIVE_TUTORIALS.map((t) => (
-              <DriveFolder key={t.tool} {...t} />
+              <article className="tp-drive" id={t.anchor} key={t.tool}>
+                <header className="tp-drive__head">
+                  <div className="tp-drive__titles">
+                    <span className="tp-drive__badge">{t.files?.length ?? t.count} recursos</span>
+                    <h3 className="tp-drive__title">Cómo usar {t.tool}</h3>
+                  </div>
+                  <a className="tp-drive__open" href={t.url} target="_blank" rel="noopener noreferrer">Abrir en Drive ↗</a>
+                </header>
+                <p className="tp-drive__note">{t.note}</p>
+                {t.route ? (
+                  <div className="tp-drive__catalog">
+                    <Link className="tp-btn tp-btn--primary" to={t.route}>Ver todas las guías y archivos ↗</Link>
+                  </div>
+                ) : (
+                  <ul className="tp-drive__files" aria-label={`Archivos de ${t.tool}`}>
+                    {t.files.map(file => (
+                      <li key={file.id}>
+                        <a href={file.url} target="_blank" rel="noopener noreferrer">
+                          <span><small>{file.type}</small><strong>{file.title}</strong></span>
+                          <span aria-hidden="true">↗</span>
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </article>
             ))}
           </div>
         </div>

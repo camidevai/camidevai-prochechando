@@ -606,3 +606,16 @@
 @media (prefers-reduced-motion: reduce) {
   .tp-btn, .tp-fav, .tp-about__card, .tp-edu__card, .tp-final__btn, .tp-fab { transition: none; }
 }
+
+/* Catálogo de recursos: enlaces individuales, sin depender de un iframe. */
+#recursos-syntx { scroll-margin-top: 100px; }
+.tp-drive__catalog { padding: 4px 18px 20px; }
+.tp-drive__files { list-style: none; margin: 0; padding: 0 18px 12px; }
+.tp-drive__files li { border-top: 1px solid var(--border-soft); }
+.tp-drive__files a { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 0; color: var(--fg-strong); text-decoration: none; }
+.tp-drive__files a > span:first-child { min-width: 0; display: grid; gap: 3px; }
+.tp-drive__files strong { font-size: 0.92rem; font-weight: 600; overflow-wrap: anywhere; }
+.tp-drive__files small { color: var(--muted); font-size: 0.74rem; }
+.tp-drive__files a > span:last-child { color: var(--brand); flex: none; }
+.tp-drive__files a:hover strong, .tp-drive__files a:focus-visible strong { text-decoration: underline; }
+@media (max-width: 480px) { .tp-tutoriales__grid { grid-template-columns: minmax(0, 1fr); } .tp-drive__head { flex-wrap: wrap; } }
