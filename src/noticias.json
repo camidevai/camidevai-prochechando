@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-28",
+    "tool": "Modo IA de Google",
+    "price": "Con plan gratis",
+    "title": "Google explica cómo planificar almuerzos y compras con IA",
+    "summary": "En su guía para 2027, Google propone usar el Modo IA del buscador para organizar el menú. Prueba con «Con el arroz y las lentejas que tengo, arma tres almuerzos para cuatro personas y separa lo que falta comprar en la feria y en el supermercado». En Chile puedes hacer esta consulta gratis, con límites diarios que pueden variar según la demanda y el plan.",
+    "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+    "cover": "2026-12-28-google-menu-compras",
+    "alt": "Un canasto violeta con choclo, tomate, zanahoria y hojas verdes junto a una lista amarilla de compras y una lupa."
+  },
+  {
     "date": "2026-12-22",
     "tool": "Claude",
     "price": "De pago",
