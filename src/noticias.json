@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-29",
+    "tool": "Chile Aprende IA",
+    "price": "Gratis",
+    "title": "Chile Aprende IA llega a La Araucanía con clases por WhatsApp",
+    "summary": "La Universidad Autónoma anunció en Temuco el lanzamiento regional de este programa de ocho cápsulas por WhatsApp. Aprenderás a formular preguntas y verificar respuestas, por ejemplo, al revisar si el resumen de una oferta laboral coincide con el aviso original. Hay 200.000 cupos gratuitos a nivel nacional y no necesitas conocimientos técnicos previos.",
+    "url": "https://www.uautonoma.cl/chile-aprende-ia/",
+    "cover": "2026-12-29-chile-aprende-ia-temuco",
+    "alt": "Celular violeta con birrete amarillo y globos de diálogo entre araucarias y un volcán nevado."
+  },
+  {
     "date": "2026-12-28",
     "tool": "Modo IA de Google",
     "price": "Con plan gratis",
