@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-30",
+    "tool": "LLM Control Center",
+    "price": "Gratis",
+    "title": "LLM Control Center renueva su panel para gestionar IA en Linux",
+    "summary": "La versión 2.4.1 organiza los servicios de IA y el uso de memoria en tarjetas. Desde el panel puedes activar Whisper para transcribir una entrevista y Piper para escuchar en voz alta el guion que armes con ella. El programa es gratuito y funciona en tu computador, pero necesitas instalar los modelos y contar con memoria suficiente para ejecutarlos.",
+    "url": "https://github.com/gh-wsits/llm-cc/releases/tag/v2.4.1",
+    "cover": "2026-12-30-llm-cc-linux",
+    "alt": "Monitor violeta con cuatro tarjetas de audio y rendimiento, acompañado de audífonos amarillos sobre fondo verde menta."
+  },
+  {
     "date": "2026-12-29",
     "tool": "Chile Aprende IA",
     "price": "Gratis",
