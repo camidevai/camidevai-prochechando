@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-31",
+    "tool": "Subtitle Edit",
+    "price": "Gratis",
+    "title": "Subtitle Edit publica una nueva beta para subtitular videos con IA",
+    "summary": "La versión 5.6.0 beta 7 está disponible para Windows, macOS y Linux. Prueba Whisper en tu computador para subtitular un reel sin subir el audio a la nube y revisa cómo transcribió los nombres y modismos chilenos. El uso local es gratuito, pero necesitas descargar un modelo compatible con tu equipo.",
+    "url": "https://github.com/SubtitleEdit/subtitleedit/releases/tag/v5.6.0-beta7",
+    "cover": "2026-12-31-subtitle-edit-beta7",
+    "alt": "Un pájaro amarillo canta en una pantalla violeta con dos líneas de subtítulos, una claqueta y una onda de audio."
+  },
+  {
     "date": "2026-12-30",
     "tool": "LLM Control Center",
     "price": "Gratis",
