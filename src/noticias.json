@@ -11,6 +11,16 @@
   },
   {
     "date": "2026-12-30",
+    "tool": "InvokeAI",
+    "price": "Gratis",
+    "title": "InvokeAI permite suavizar los trazos del pincel y la goma",
+    "summary": "La versión 7.0.2 permite ajustar el suavizado del pincel y la goma entre 0 y 100 %. Prueba a delinear la cordillera en una foto para cambiar solo el cielo con IA y darle un atardecer distinto a cada lámina de un carrusel. El editor local es gratuito y requiere un equipo compatible con el modelo elegido, mientras que MiniMax cobra por usar su API.",
+    "url": "https://github.com/invoke-ai/InvokeAI/releases/tag/v7.0.2",
+    "cover": "2026-12-30-invokeai-trazos",
+    "alt": "Un pincel amarillo dibuja una curva violeta sobre tres láminas superpuestas con montañas y un sol."
+  },
+  {
+    "date": "2026-12-30",
     "tool": "LLM Control Center",
     "price": "Gratis",
     "title": "LLM Control Center renueva su panel para gestionar IA en Linux",
